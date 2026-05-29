@@ -76,7 +76,7 @@ User Story21/
 ## Installation
 
 ```bash
-cd "User Story21"
+
 pip install -r requirements.txt
 ```
 
@@ -225,8 +225,6 @@ Processing logs are written to stdout with timestamps:
 2025-05-01 10:00:00 - ride_processor - WARNING - Rejected ride RID003: SUSPENDED_DRIVER
 ```
 
----
 
-## License
 
-Internal use — UnifyCX Internship project.
+
