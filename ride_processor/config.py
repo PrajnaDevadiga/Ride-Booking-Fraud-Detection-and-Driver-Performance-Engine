@@ -1,0 +1,6 @@
+"""Application configuration constants."""
+
+SUSPICIOUS_FARE_THRESHOLD = 3000
+RAPID_ACTIVITY_MIN_RIDES = 3  # more than 2 rides
+RAPID_ACTIVITY_WINDOW_MINUTES = 5
+DRIVER_STATUS_ACTIVE = "ACTIVE"

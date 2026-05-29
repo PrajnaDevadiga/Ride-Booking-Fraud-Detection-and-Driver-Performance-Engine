@@ -1,0 +1,14 @@
+{
+  "DRV001": {
+    "total_completed_rides": 4,
+    "total_revenue": 5980.0
+  },
+  "DRV002": {
+    "total_completed_rides": 1,
+    "total_revenue": 280.0
+  },
+  "DRV006": {
+    "total_completed_rides": 1,
+    "total_revenue": 190.0
+  }
+}

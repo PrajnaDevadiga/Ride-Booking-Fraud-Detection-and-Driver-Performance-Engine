@@ -1,0 +1,7 @@
+driver_id,driver_name,status,rating
+DRV001,Rahul,ACTIVE,4.8
+DRV002,Sneha,ACTIVE,4.5
+DRV003,Kiran,SUSPENDED,3.9
+DRV004,Arjun,ACTIVE,4.9
+DRV005,Meena,ACTIVE,4.2
+DRV006,Vikram,ACTIVE,4.7

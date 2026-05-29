@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-05-29T17:16:50.113687+00:00",
+  "total_tests": 18,
+  "passed": 18,
+  "failed": 0,
+  "skipped": 0,
+  "exit_status": 0,
+  "test_cases": [
+    {
+      "test_case_id": "TC-001",
+      "test_name": "test_invalid_driver_rejected",
+      "description": "Reject ride when driver_id is not in master file",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 0.49,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-002",
+      "test_name": "test_suspended_driver_rejected",
+      "description": "Reject ride when driver status is SUSPENDED",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 1.0,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-003",
+      "test_name": "test_invalid_timestamp_rejected",
+      "description": "Reject ride when ride_time is invalid",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 0.52,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-004",
+      "test_name": "test_negative_fare_rejected",
+      "description": "Reject ride when fare_amount is negative",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 2.44,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-005",
+      "test_name": "test_invalid_fare_string_rejected",
+      "description": "Reject ride when fare_amount is not numeric",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 1.1,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-006",
+      "test_name": "test_null_timestamp_rejected",
+      "description": "Reject ride when ride_time is null",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 0.52,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-007",
+      "test_name": "test_zero_fare_rejected",
+      "description": "Reject ride when fare_amount is zero",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 1.24,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-008",
+      "test_name": "test_valid_ride_accepted",
+      "description": "Accept ride when all business rules pass",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 1.02,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-009",
+      "test_name": "test_suspicious_high_fare_detection",
+      "description": "Flag rides with fare greater than 3000 as SUSPICIOUS",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 2.05,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-010",
+      "test_name": "test_fare_at_threshold_not_suspicious",
+      "description": "Do not flag rides with fare equal to 3000",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 1.46,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-011",
+      "test_name": "test_rapid_activity_detection",
+      "description": "Flag driver with more than 2 rides within 5 minutes",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 6.19,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-012",
+      "test_name": "test_combined_fraud_flags",
+      "description": "Flag ride with both SUSPICIOUS and RAPID_ACTIVITY",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 8.15,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-013",
+      "test_name": "test_driver_revenue_calculation",
+      "description": "Calculate accurate total revenue per driver",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 1.53,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-014",
+      "test_name": "test_analytics_empty_rides",
+      "description": "Return empty summary when no valid rides exist",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 0.43,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-015",
+      "test_name": "test_empty_suspicious_report",
+      "description": "Return empty suspicious report for no valid rides",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 1.09,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-016",
+      "test_name": "test_logger_reuse",
+      "description": "Return existing logger instance on repeated setup",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 0.21,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-017",
+      "test_name": "test_main_entry_point",
+      "description": "Execute main entry point without errors",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 47.99,
+      "error_message": ""
+    },
+    {
+      "test_case_id": "TC-018",
+      "test_name": "test_integration_with_sample_data",
+      "description": "End-to-end processing with project CSV fixtures",
+      "module": "test_ride_processor",
+      "status": "PASSED",
+      "duration_ms": 55.01,
+      "error_message": ""
+    }
+  ]
+}
